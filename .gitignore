@@ -1,0 +1,17 @@
+# Entorno virtual
+venv/
+
+# Variables de entorno y contraseñas
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de respaldo de la base de datos
+*.backup
+papeleria.sql
+papeleria_compatible.sql
+
+# Git
+.git/
